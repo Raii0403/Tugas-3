@@ -84,6 +84,5 @@ public class MainApp {
             System.out.print((i + 1) + ". ");
             tasks.get(i).display();
         }
-        System.out.println("Total Tugas: " + tasks.size());
     }
 }
